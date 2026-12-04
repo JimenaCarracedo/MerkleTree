@@ -2,7 +2,7 @@
 
 Implementación modular desde cero de un **Árbol de Merkle** en lenguaje **C (estándar C11)** para verificación eficiente de integridad de datos, desarrollada como proyecto final para **Taller de Programación II** (Instituto Politécnico Superior "Gral. San Martín" - UNR).
 
-📄 **[Ver Informe Técnico Completo (Diseño, Complejidad y Casos de Prueba)](../Informe_Tecnico_MerkleTree.pdf)**
+📄 **[Ver Informe Técnico Completo (Diseño, Complejidad y Casos de Prueba)](docs/Informe_Tecnico_MerkleTree.pdf)**
 
 ---
 
